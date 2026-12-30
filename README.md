@@ -5,6 +5,7 @@
 *Cloud Computing case study · MSc Data Science (Year 1) · Damasani Naga Venkata Sai Sri Parvathi*
 
 🔗 **Live dashboard:** https://saisriparvathi2036.github.io/coldchain-guardian/
+
 The dashboard is shown below and runs live at the link at the top of this page.
 
 ![Dashboard](docs/images/dashboard.png)
