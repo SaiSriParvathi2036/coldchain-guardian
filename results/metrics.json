@@ -1,0 +1,67 @@
+{
+  "best_model": "Gradient Boosting",
+  "metrics": {
+    "threshold": 0.3032,
+    "precision": 0.4842,
+    "recall": 0.9238,
+    "f1": 0.6354,
+    "roc_auc": 0.9194,
+    "pr_auc": 0.7444,
+    "tn": 975.0,
+    "fp": 310.0,
+    "fn": 24.0,
+    "tp": 291.0,
+    "precision_at_0.5": 0.5591,
+    "recall_at_0.5": 0.8413
+  },
+  "all_models": [
+    {
+      "model": "Logistic Regression",
+      "threshold": 0.3712,
+      "precision": 0.4412,
+      "recall": 0.9175,
+      "f1": 0.5959,
+      "roc_auc": 0.8918,
+      "pr_auc": 0.6702,
+      "tn": 919,
+      "fp": 366,
+      "fn": 26,
+      "tp": 289,
+      "val_pr_auc": 0.6435,
+      "precision_at_0.5": 0.4924,
+      "recall_at_0.5": 0.8254
+    },
+    {
+      "model": "Random Forest",
+      "threshold": 0.2922,
+      "precision": 0.5108,
+      "recall": 0.9016,
+      "f1": 0.6521,
+      "roc_auc": 0.9189,
+      "pr_auc": 0.7243,
+      "tn": 1013,
+      "fp": 272,
+      "fn": 31,
+      "tp": 284,
+      "val_pr_auc": 0.6872,
+      "precision_at_0.5": 0.6647,
+      "recall_at_0.5": 0.7175
+    },
+    {
+      "model": "Gradient Boosting",
+      "threshold": 0.3032,
+      "precision": 0.4842,
+      "recall": 0.9238,
+      "f1": 0.6354,
+      "roc_auc": 0.9194,
+      "pr_auc": 0.7444,
+      "tn": 975,
+      "fp": 310,
+      "fn": 24,
+      "tp": 291,
+      "val_pr_auc": 0.7348,
+      "precision_at_0.5": 0.5591,
+      "recall_at_0.5": 0.8413
+    }
+  ]
+}

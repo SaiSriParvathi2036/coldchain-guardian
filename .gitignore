@@ -1,0 +1,11 @@
+# secrets and local files: never commit these
+.env
+.suffix
+function.zip
+__pycache__/
+*.pyc
+.venv/
+*.log
+# the Kaggle dataset and files derived from it are not redistributed
+data/*.csv
+powerbi/

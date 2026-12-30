@@ -1,0 +1,4 @@
+model,threshold,precision,recall,f1,roc_auc,pr_auc,tn,fp,fn,tp,val_pr_auc,precision_at_0.5,recall_at_0.5
+Logistic Regression,0.3712,0.4412,0.9175,0.5959,0.8918,0.6702,919,366,26,289,0.6435,0.4924,0.8254
+Random Forest,0.2922,0.5108,0.9016,0.6521,0.9189,0.7243,1013,272,31,284,0.6872,0.6647,0.7175
+Gradient Boosting,0.3032,0.4842,0.9238,0.6354,0.9194,0.7444,975,310,24,291,0.7348,0.5591,0.8413

@@ -1,0 +1,10 @@
+scikit-learn==1.5.2
+numpy==1.26.4
+pandas==2.2.3
+joblib==1.4.2
+matplotlib==3.9.2
+# Azure scripts
+azure-eventhub
+websocket-client
+azure-cosmos
+azure-storage-blob

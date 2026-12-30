@@ -1,0 +1,16 @@
+,importance
+temp_recovery_rate,0.1473
+rh_std,0.1461
+transit_days,0.1438
+temp_max_c,0.1294
+door_opens,0.0815
+fill_ratio,0.035
+leg_count,0.0213
+rh_mean,0.0062
+sensor_gap_hours,0.0038
+product_volume_l,0.0037
+temp_mean_c,0.0017
+temp_min_c,0.001
+temp_std_c,0.0002
+vibration_index,-0.0003
+rh_max,-0.0019
