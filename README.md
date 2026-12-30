@@ -6,7 +6,7 @@
 
 🔗 **Live dashboard:** https://saisriparvathi2036.github.io/coldchain-guardian/
 
-
+![Dashboard](docs/images/dashboard.png)
 
 **Contents:** [I. Abstract](#i-abstract) · [II. Introduction](#ii-introduction) · [III. Case Study](#iii-case-study) · [IV. Screenshots](#iv-screenshots) · [V. Conclusion](#v-conclusion) · [VI. References](#vi-references) · [Repository and how to run it](#repository-and-how-to-run-it)
 
