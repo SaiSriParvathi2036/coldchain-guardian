@@ -2,7 +2,7 @@
 
 ## Predicting Silent Failures in Vaccine Shipments Using Machine Learning on Microsoft Azure
 
-*Cloud Computing case study · MSc Data Science (Year 1) · Damasani Naga Venkata Sai Sri Parvathi*
+*Cloud Computing Project · MSc Data Science (Year 1) · Damasani Naga Venkata Sai Sri Parvathi*
 
 🔗 **Live dashboard:** https://saisriparvathi2036.github.io/coldchain-guardian/
 
